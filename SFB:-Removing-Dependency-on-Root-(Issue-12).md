@@ -1,5 +1,7 @@
 # Software Field Bulletin (April 12, 2023)
 
+Regarding [Issue 12](https://github.com/JACOBSMILE/tmodloader1.4/issues/12)
+
 As part of security hardening efforts, the tModLoader 1.4 container has been updated to remove the dependency of the Root user in the container as of April 12, 2023. 
 
 This update will break existing Docker start scripts which map world and mod directories to host directories. 
