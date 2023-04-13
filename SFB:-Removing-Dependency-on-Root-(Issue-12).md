@@ -16,8 +16,8 @@ Prior to this change, containers which map world directories will use something 
 Note the use of the /root/ directory. This will no longer be accessible during the start of the container, and thus, will need to be updated to the following:
 
 ```bash
--v $TMOD_WORLDS:/home/npc/.local/share/Terraria/tModLoader/Worlds
--v $TMOD_WORKSHOP:/home/npc/terraria-server/workshop-mods
+-v $TMOD_WORLDS:/home/terraria/.local/share/Terraria/tModLoader/Worlds
+-v $TMOD_WORKSHOP:/home/terraria/terraria-server/workshop-mods
 ```
 
 ... Where $TMOD_WORLDS is a HOST directory where your worlds are stored, and $TMOD_WORKSHOP is a HOST directory where your mods are stored.
