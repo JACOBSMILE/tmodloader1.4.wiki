@@ -16,10 +16,10 @@ Prior to this change, containers which map world directories will use something 
 Note the use of the /root/ directory. This will no longer be accessible during the start of the container, and thus, will need to be updated to the following:
 
 ```bash
--v $TMOD_WORLDS:$HOME/.local/share/Terraria/tModLoader/Worlds
--v $TMOD_WORKSHOP:$HOME/terraria-server/workshop-mods
+-v $TMOD_WORLDS:/home/npc/.local/share/Terraria/tModLoader/Worlds
+-v $TMOD_WORKSHOP:/home/npc/terraria-server/workshop-mods
 ```
 
 ... Where $TMOD_WORLDS is a HOST directory where your worlds are stored, and $TMOD_WORKSHOP is a HOST directory where your mods are stored.
 
-For the time being, the container will notify you upon launch that this change has happened, and you will need to update your configuration. 
+For the time being, the container will notify you upon launch that this change has happened, and you will need to update your configuration. To disable the update notice upon starting the container, set the `UPDATE_NOTICE` environment variable equal to 'false'. 
